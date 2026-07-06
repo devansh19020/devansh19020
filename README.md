@@ -23,7 +23,7 @@
 
 ---
 
-### 👋 About me
+###  About me
 
 ```java
 public class Devansh {
@@ -40,13 +40,13 @@ public class Devansh {
 
 ---
 
-### 🚀 Featured projects
+###  Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 🛡️ [Heimdall](https://github.com/devansh19020/TODO-heimdall-repo)
+####  [Heimdall](https://github.com/devansh19020/TODO-heimdall-repo)
 <!-- TODO: replace the repo link above -->
 Multi-tenant **API gateway** built on Spring Boot microservices: one entry point that routes, secures and isolates traffic for many tenants.
 
@@ -58,7 +58,7 @@ Multi-tenant **API gateway** built on Spring Boot microservices: one entry point
 </td>
 <td width="50%" valign="top">
 
-#### ⚓ [AnchorAI](https://tinyurl.com/devanshp4) — Codebase Intelligence Platform
+####  [AnchorAI](https://tinyurl.com/devanshp4) — Codebase Intelligence Platform
 Multi-user **Gen AI** platform: import a GitHub repo and ask questions about its architecture, classes and API flows in plain English.
 
 - **RAG pipeline:** async Kafka indexing → code chunking → Gemini embeddings → ChromaDB vector search
@@ -74,14 +74,14 @@ Multi-user **Gen AI** platform: import a GitHub repo and ask questions about its
 <summary><b>More projects</b></summary>
 <br/>
 
-- 🔍 **[Deep Packet Inspection Engine](https://github.com/devansh19020/deep-packet-inspection-engine)**: PCAP-based network inspection engine in Java with TCP stream reassembly, HTTP/TLS-SNI/DNS parsing and a JSON-driven security rule engine.
-- ✅ **[RESTful Task Manager API](https://tinyurl.com/devanshp3)**: Spring Boot backend with JWT + refresh tokens, role-based access (ADMIN/USER), pagination, Swagger docs and JUnit/Mockito tests.
+-  **[Deep Packet Inspection Engine](https://github.com/devansh19020/deep-packet-inspection-engine)**: PCAP-based network inspection engine in Java with TCP stream reassembly, HTTP/TLS-SNI/DNS parsing and a JSON-driven security rule engine.
+-  **[RESTful Task Manager API](https://tinyurl.com/devanshp3)**: Spring Boot backend with JWT + refresh tokens, role-based access (ADMIN/USER), pagination, Swagger docs and JUnit/Mockito tests.
 
 </details>
 
 ---
 
-### 🛠️ Tech stack
+###  Tech stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,python,react,maven&perline=7" /><br/>
@@ -91,15 +91,15 @@ Multi-user **Gen AI** platform: import a GitHub repo and ask questions about its
 
 ---
 
-### 🏆 Highlights
+###  Highlights
 
-- 🥈 **Runner-Up, Neural Nexus Hackathon**: AI-focused hackathon on Unstop, 769 registered teams
-- ☁️ **[AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/8ed1b9ac-e671-4144-b8dc-1411dda9925a/public_url)**
-- 💻 **Tech Lead, Pahadi Club**: built event websites for 500+ participants and ran registrations and tech ops
+-  **Runner-Up, Neural Nexus Hackathon**: AI-focused hackathon on Unstop, 769 registered teams
+-  **[AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/8ed1b9ac-e671-4144-b8dc-1411dda9925a/public_url)**
+-  **Tech Lead, Pahadi Club**: built event websites for 500+ participants and ran registrations and tech ops
 
 ---
 
-### 📊 Problem solving
+###  Problem solving
 
 <div align="center">
 
@@ -108,7 +108,7 @@ Multi-user **Gen AI** platform: import a GitHub repo and ask questions about its
 </a>
 </div>
 
-### 💻 GitHub
+###  GitHub
 
 <div align="center">
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fdevansh19020&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&color=2EA8E0&labelColor=0d1117" />
@@ -119,12 +119,12 @@ Multi-user **Gen AI** platform: import a GitHub repo and ask questions about its
 
 ---
 
-### 🌱 Right now
+###  Right now
 
-- 🔨 Building **Heimdall** and **AnchorAI**
-- 🤖 Going deeper into **Gen AI**: RAG, LLM apps, and putting AI features into production backends
-- 🧠 Practising DSA daily and learning **system design** (LLD + HLD)
-- 🤝 Open to backend and Gen AI engineering roles, and interesting collaborations: [say hi](mailto:devanshrawat1925@gmail.com)
+-  Building **Heimdall** and **AnchorAI**
+-  Going deeper into **Gen AI**: RAG, LLM apps, and putting AI features into production backends
+-  Practising DSA daily and learning **system design** (LLD + HLD)
+-  Open to backend and Gen AI engineering roles, and interesting collaborations: [say hi](mailto:devanshrawat1925@gmail.com)
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" />
